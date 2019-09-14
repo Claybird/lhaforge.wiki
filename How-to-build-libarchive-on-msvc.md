@@ -1,4 +1,4 @@
-# LibArchiveをMSVC2017でコンパイルする方法
+# libarchiveをMSVC2017でコンパイルする方法
 
  - 方針1:DLLではなく、static linkとする
    - 理由:ユーザーにとってDLLが多いのは混乱を招くと考えるため
