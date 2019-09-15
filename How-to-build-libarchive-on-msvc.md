@@ -95,4 +95,55 @@ static inline __m128i _mm_set_epi64x( const uint64_t u1, const uint64_t u0 )
 ~~~
 
 
+## 動作確認
+~~~
+//https://github.com/libarchive/libarchive/wiki/Examples
+#define LIBARCHIVE_STATIC
+#include <stdio.h>
+#include "archive.h"
+#include "archive_entry.h"
+#include <string>
+#include <vector>
+#include <assert.h>
+#define ASSERT assert
+#include <windows.h>
+#include <locale.h>
+
+
+#include <io.h>
+#include <fcntl.h>
+int main()
+{
+	setlocale(LC_ALL, "");
+	_setmode(_fileno(stdout), _O_U8TEXT);
+	struct archive *a;
+	struct archive_entry *entry;
+	int r;
+
+	a = archive_read_new();
+	archive_read_support_filter_all(a);
+	archive_read_support_format_all(a);
+	r = archive_read_open_filename(a, "z:/test/テスト.zip", 10240);
+	if (r != ARCHIVE_OK) {
+		printf("archive not found\n");
+		return 1;
+	}
+	while (archive_read_next_header(a, &entry) == ARCHIVE_OK) {
+		const wchar_t* p = archive_entry_pathname_w(entry);
+		ASSERT(p);
+		std::wstring name = p;
+		wprintf(L"%s\n", name.c_str());
+		archive_read_data_skip(a);
+	}
+	archive_read_close(a);
+	r = archive_read_free(a);
+	if (r != ARCHIVE_OK) {
+		printf("Failed to close archive\n");
+		return 2;
+	}
+	return 0;
+}
+~~~
+
+
 
