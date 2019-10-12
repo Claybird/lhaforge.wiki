@@ -53,7 +53,10 @@ visual/以下にVS用のソリューションファイルあり。
  - [pcre](https://www.pcre.org/): 正規表現、[リストに現れるが不使用](https://gitlab.kitware.com/yrHeTaTeJlb/cmake/commit/b81a4e1568c58d733051d9f27cd070761f264a80)
  - libgcc: GCCのランタイムライブラリ。GCC不使用なので不要。
 
-## 手順3: libarchive
+## 手順3: libarchiveのconfig.hの修正
+ "#define HAVE_ICONV 1"を手動で追加しないと、iconvを使用してくれない
+
+## 手順4: libarchive
 最後に、libarchiveをcmakeにかけ、プロジェクトを作らせる
 
 ## libb2をどうしてもVSでコンパイルするには
