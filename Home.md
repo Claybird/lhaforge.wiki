@@ -3,7 +3,7 @@ LhaForge2は、Windows用圧縮解凍ソフトです。圧縮解凍エンジン�
 
 LhaForge2はMITライセンスで公開されており、個人利用・商用利用を問わず、無償で使用することが出来ます。
 
-![image](https://github.com/user-attachments/assets/48135bdc-f152-4a67-afd7-7c3b9ca7fdac)
+![image](https://github.com/user-attachments/assets/b6070d10-69f0-47c6-825a-b5e02663539a)
 
 # 対応フォーマット
 
