@@ -5,6 +5,10 @@ LhaForge2はMITライセンスで公開されており、個人利用・商用�
 
 ![image](https://github.com/user-attachments/assets/b6070d10-69f0-47c6-825a-b5e02663539a)
 
+# コマンドライン引数
+[[コマンドライン引数|Command-line-arguments]]
+
+
 # 対応フォーマット
 
 ## 圧縮・解凍・テストの全てに対応
