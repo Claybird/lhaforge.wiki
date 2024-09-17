@@ -81,8 +81,9 @@ LhaForge2ではUNICODE制御文字を無害な文字に置き換える対策を�
 - [simpleini](https://github.com/brofield/simpleini)
 - [WTL(Windows Template Library)](https://sourceforge.net/projects/wtl/)
 
-# 旧バージョンとの違い
-
+# 変更履歴
+[[変更履歴一覧|changelog]]
+## 旧バージョンとの違い
 旧バージョン(Ver.1.6.7およびそれ以前)では統合アーカイバプロジェクトのDLLを利用していましたが、LhaForge Ver.2.0.0以降では使用しなくなりました。ほぼ全てのソースコードを書き換える、大幅な変更が加えられています。
 これに伴い、従来サポートしていた形式の一部が非対応になったほか、アーカイバ「Noah」の機能拡張スクリプトB2Eへの対応も終了しています。
 
