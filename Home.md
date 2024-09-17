@@ -43,8 +43,19 @@ LhaForge2はMITライセンスで公開されており、個人利用・商用�
 - [hki](https://www.madobe.net/archiver/lib/unhki32.html)
 - [bel](https://www.madobe.net/archiver/lib/unbel32.html)
 - [ace](https://www.madobe.net/archiver/lib/UnAceV2J.html)
-  
-  
+
+## セキュリティ対策
+LhaForge2では以下のセキュリティ対策を行っています。
+
+### Directory Traversal
+2004年7月末に「窓の杜」の記事「多くの解凍ソフトに指定外の場所へファイルが解凍されてしまう脆弱性が存在」で一般に知られるようになった「Directory Traversal」は、ユーザーの予期しない場所にファイルを解凍できてしまう脆弱性です。
+
+LhaForge2では不正なパスを無害な文字に置き換える対策を行っています。
+
+### UNICODE制御文字によるファイル名偽装
+UNICODEの制御文字のうち、「見えない文字」や「文字方向を反転させる文字」はファイル名を偽装するために悪用されることがあります。
+
+LhaForge2ではUNICODE制御文字を無害な文字に置き換える対策を行っています。
 
 # 使用しているライブラリ
 
